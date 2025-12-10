@@ -1,0 +1,24 @@
+# IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# Gradle
+.gradle/
+build/
+
+# Kotlin / JVM
+*.class
+*.jar
+*.war
+*.ear
+
+# Mac
+.DS_Store
+
+# Node modules (in case project contains React frontend)
+node_modules/
+**/node_modules/
+.cache/
+**/.cache/

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base icon sizes scaled up ~40% -->
+    <dimen name="icon_md">31dp</dimen>
+    <dimen name="icon_sm">22dp</dimen>
+
+    <!-- Circular ring sizes increased by 50% over previous 44dp/36dp -->
+    <dimen name="ring_outer">66dp</dimen>
+    <dimen name="ring_inner">54dp</dimen>
+
+    <!-- Spacing and card paddings -->
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_gap">20dp</dimen>
+    <dimen name="pill_radius">20dp</dimen>
+</resources>

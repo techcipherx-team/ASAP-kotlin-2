@@ -1,0 +1,9 @@
+2025-10-08T17:39:36.360Z [ctureModificationListener$Companion.initForProject] INFO ProjectStructureModificationListener is init for project asap
+2025-10-08T17:39:36.361Z [s.AiToolwindowsInitializer.reinitializeToolWindows] INFO AI state ENABLED
+2025-10-08T17:39:36.365Z [intellij.services.AiInitializeManager.initializeAI] INFO IntelliJ listens web server on port: 63342
+2025-10-08T17:39:36.376Z [y.aiintellij.ui.panels.AIToolWindowLogPanel.<init>] INFO initializing a logs panel
+2025-10-08T17:39:36.377Z [els.AIToolWindowLogPanel.reloadAdditionalLogPanels] INFO reloading additional log panels
+2025-10-08T17:39:36.377Z [els.AIToolWindowLogPanel.reloadAdditionalLogPanels] INFO not in developer mode, skipping
+2025-10-08T17:39:36.387Z [y.aiintellij.ui.panels.AIToolWindowLogPanel.<init>] INFO initializing a logs panel
+2025-10-08T17:39:36.387Z [els.AIToolWindowLogPanel.reloadAdditionalLogPanels] INFO reloading additional log panels
+2025-10-08T17:39:36.387Z [els.AIToolWindowLogPanel.reloadAdditionalLogPanels] INFO not in developer mode, skipping
